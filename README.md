@@ -3,6 +3,8 @@
 A 3D portfolio for a first-year Artificial Intelligence engineering student.
 One swarm of 3,600 beads builds every object on the page: a shuttlecock, skill symbols, a racket, a drone and a brain.
 
+**Live site: https://radha-upadhye-portfolio-production.up.railway.app**
+
 ## Run it
 
 ```
@@ -24,6 +26,11 @@ npm start        # the finished site on http://localhost:3000
 | `projects/` | Six mini-projects, each with its own page |
 | `server/` | A small Node.js server with the quiz API |
 | `resume/resume.html` | Source of the resume PDF. Print it to PDF and save it in `public/`. |
+
+## Going live
+
+The site runs on Railway, which builds the `main` branch with `npm run build` and starts it with `npm start`.
+If the web address changes, update it here and in `index.html`.
 
 ## Mini-projects
 

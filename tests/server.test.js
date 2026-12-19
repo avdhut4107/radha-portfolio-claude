@@ -39,3 +39,10 @@ test('every page loads', async () => {
   }
   assert.equal((await fetch(`${base}/nope`)).status, 404)
 })
+test('the picture for shared links is a real JPEG', async () => {
+  const page = await (await fetch(`${base}/`)).text()
+  const url = new URL(/property="og:image" content="([^"]+)"/.exec(page)[1])
+  const r = await fetch(base + url.pathname)
+  assert.equal(r.headers.get('content-type'), 'image/jpeg')
+  assert.deepEqual([...new Uint8Array(await r.arrayBuffer()).slice(0, 3)], [0xff, 0xd8, 0xff])
+})
