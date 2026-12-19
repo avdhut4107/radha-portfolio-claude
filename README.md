@@ -29,7 +29,7 @@ npm start        # the finished site on http://localhost:3000
 
 ## Going live
 
-The site runs on Railway, which builds the `main` branch with `npm run build` and starts it with `npm start`.
+The site runs on Railway. Every push to `main` is built with `npm run build`, started with `npm start` and goes live by itself.
 If the web address changes, update it here and in `index.html`.
 
 ## Mini-projects
