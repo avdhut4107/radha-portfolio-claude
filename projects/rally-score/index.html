@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Rally Score</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <script>document.documentElement.dataset.theme = new URLSearchParams(location.search).get('theme') || 'light'</script>
+    <link rel="stylesheet" href="../shared.css" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="page">
+      <header>
+        <h1 id="title" aria-live="polite">Tap a side when they win the rally</h1>
+        <p class="hint" id="note">First to 21, and you must lead by two.</p>
+      </header>
+      <div class="court">
+        <button class="side" data-side="0"><b class="num">0</b><span class="games"></span></button>
+        <button class="side" data-side="1"><b class="num">0</b><span class="games"></span></button>
+        <i class="server" aria-hidden="true"></i>
+      </div>
+      <div class="names">
+        <label>Left player <input id="n0" value="Radha" maxlength="14" autocomplete="off" /></label>
+        <label>Right player <input id="n1" value="Opponent" maxlength="14" autocomplete="off" /></label>
+      </div>
+      <div class="row">
+        <button class="btn" id="undo">Undo</button>
+        <button class="btn" id="new">New match</button>
+        <p class="hint" id="past"></p>
+      </div>
+    </main>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>

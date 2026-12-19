@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Can I Miss This One?</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <script>document.documentElement.dataset.theme = new URLSearchParams(location.search).get('theme') || 'light'</script>
+    <link rel="stylesheet" href="../shared.css" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="page">
+      <h1 id="answer" aria-live="polite"></h1>
+      <p class="hint" id="why"></p>
+      <div class="seats" id="seats" aria-hidden="true"></div>
+      <form class="controls" onsubmit="return false">
+        <label>Classes held so far <input id="held" type="number" inputmode="numeric" min="0" max="999" value="46" /></label>
+        <label>Classes I attended <input id="went" type="number" inputmode="numeric" min="0" max="999" value="38" /></label>
+        <label>Attendance I need <output id="limitOut">75%</output><input id="limit" type="range" min="50" max="95" step="5" value="75" /></label>
+      </form>
+      <div class="row">
+        <button class="btn go" id="go">I went today</button>
+        <button class="btn" id="miss">I missed today</button>
+      </div>
+    </main>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>

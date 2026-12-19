@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Radha Upadhye | AI engineering student and future UI/UX designer</title>
+    <meta name="description" content="Portfolio of Radha Upadhye, a first-year Artificial Intelligence engineering student. Skills, six working mini-projects, clubs and contact." />
+    <meta name="theme-color" content="#1a7446" />
+    <meta property="og:title" content="Radha Upadhye" />
+    <meta property="og:description" content="First-year AI engineering student, national-level badminton player, future UI/UX designer." />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" as="image" href="/img/radha.webp" type="image/webp" />
+    <script>
+      // Set the theme before the first paint so the page never flashes
+      let t; try { t = localStorage.getItem('theme') } catch {}
+      document.documentElement.dataset.theme = t || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')
+    </script>
+    <noscript><style>[data-rise], .desk-text li { opacity: 1 !important; transform: none !important; }</style></noscript>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

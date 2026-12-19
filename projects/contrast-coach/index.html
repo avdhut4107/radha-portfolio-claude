@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contrast Coach</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <script>document.documentElement.dataset.theme = new URLSearchParams(location.search).get('theme') || 'light'</script>
+    <link rel="stylesheet" href="../shared.css" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="page">
+      <header>
+        <h1 id="verdict" aria-live="polite"></h1>
+        <p class="hint" id="detail"></p>
+      </header>
+      <div class="coach">
+        <div class="poster" id="poster">
+          <p class="ratio" id="ratio"></p>
+          <p class="big">Club meeting on Friday</p>
+          <p>Room 204, right after the last lecture. Bring an idea you want to build and a friend who can help.</p>
+        </div>
+        <div class="panel">
+          <div class="pick"><input type="color" id="textC" value="#7ba88a" aria-label="Text colour picker" /><label>Text colour <input id="textH" maxlength="7" spellcheck="false" autocomplete="off" /></label></div>
+          <div class="pick"><input type="color" id="backC" value="#eaf6df" aria-label="Background colour picker" /><label>Background colour <input id="backH" maxlength="7" spellcheck="false" autocomplete="off" /></label></div>
+          <ul id="tests"></ul>
+          <div class="row">
+            <button class="btn go" id="fix">Fix the text colour</button>
+            <button class="btn" id="swap">Swap</button>
+          </div>
+        </div>
+      </div>
+    </main>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
