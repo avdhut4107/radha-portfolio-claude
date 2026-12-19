@@ -9,9 +9,9 @@ export const profile = {
   college: '',
   intro: 'I’m a first-year engineering student in Artificial Intelligence. I build small web projects and I want to become a UI/UX designer.',
   status: 'Open to club projects and collaborations',
-  email: 'radhasupadhye26@gmail.com',
-  phone: '+91 88057 59432',
-  phoneRaw: '918805759432',
+  email: 'aaaaaaaaaaaa@gmail.com',
+  phone: '+91 80803 14444',
+  phoneRaw: '918080314444',
   linkedin: 'https://www.linkedin.com/in/radha-upadhye-17482644b',
   // Add a GitHub username to show a live list of recent repositories under the projects.
   github: '',
